@@ -61,7 +61,14 @@ class FakeGoalsRepository implements GoalsRepository {
     return created;
   }
 
-
+  @override
+  Future<SavingsGoal> update(SavingsGoal goal) async {
+    await _network.roundTrip();
+    final index = _goals.indexWhere((g) => g.id == goal.id);
+    if (index < 0) throw const NotFoundException();
+    _goals[index] = goal;
+    return goal;
+  }
 
   @override
   Future<void> delete(String id) async {
