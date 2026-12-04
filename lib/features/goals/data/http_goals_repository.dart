@@ -41,4 +41,22 @@ class HttpGoalsRepository implements GoalsRepository {
   Future<SavingsGoal> fetchById(String id) async =>
       SavingsGoal.fromJson(asJsonMap(await _api.get('$_path/$id')));
 
- 
+  @override
+  Future<SavingsGoal> create(SavingsGoal draft) async {
+    final body = {
+      ...draft.toJson(),
+      'createdAt': DateTime.now().toUtc().toIso8601String(),
+    };
+    return SavingsGoal.fromJson(asJsonMap(await _api.post(_path, body)));
+  }
+
+  @override
+  Future<SavingsGoal> update(SavingsGoal goal) async => SavingsGoal.fromJson(
+        asJsonMap(await _api.put('$_path/${goal.id}', goal.toJson())),
+      );
+
+  @override
+  Future<void> delete(String id) async {
+    await _api.delete('$_path/$id');
+  }
+}
