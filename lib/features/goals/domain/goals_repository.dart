@@ -6,9 +6,5 @@ abstract interface class GoalsRepository {
 
   Future<SavingsGoal> fetchById(String id);
 
-  Future<SavingsGoal> create(SavingsGoal draft);
-
-  Future<SavingsGoal> update(SavingsGoal goal);
-
   Future<void> delete(String id);
 }
