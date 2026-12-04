@@ -49,4 +49,43 @@ class GoalInBase {
 }
 
 /// The header above the goals list.
+class GoalsSummary {
+  const GoalsSummary({
+    required this.total,
+    required this.completed,
+    required this.remainingInBase,
+    required this.unconverted,
+    required this.baseCurrency,
+  });
 
+  factory GoalsSummary.of(
+    List<SavingsGoal> goals,
+    RatesSnapshot? rates,
+    String baseCurrency,
+  ) {
+    var remaining = 0.0;
+    var unconverted = 0;
+    for (final goal in goals) {
+      final joined = GoalInBase.compose(goal, rates, baseCurrency);
+      final value = joined.remainingInBase;
+      if (value == null) {
+        unconverted++;
+      } else {
+        remaining += value;
+      }
+    }
+    return GoalsSummary(
+      total: goals.length,
+      completed: goals.where((g) => g.isCompleted).length,
+      remainingInBase: remaining,
+      unconverted: unconverted,
+      baseCurrency: baseCurrency,
+    );
+  }
+
+  final int total;
+  final int completed;
+  final double remainingInBase;
+  final int unconverted;
+  final String baseCurrency;
+}
