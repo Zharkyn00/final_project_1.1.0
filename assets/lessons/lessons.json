@@ -1,0 +1,201 @@
+[
+  {
+    "id": "budget-50-30-20",
+    "title": "Your first budget: 50/30/20",
+    "summary": "A simple way to split a stipend or salary into needs, wants and savings.",
+    "minutes": 4,
+    "level": "beginner",
+    "paragraphs": [
+      "A budget is a plan for your money made before you spend it, not a report written afterwards. The easiest plan to start with is the 50/30/20 rule.",
+      "Needs — about 50%: rent or dorm fees, food, transport, phone, study materials. These are the things you cannot skip this month.",
+      "Wants — about 30%: cafés, delivery, games, clothes beyond the basics, trips. Wants are fine; the rule only puts a ceiling on them.",
+      "Savings — about 20%: an emergency fund first, then goals. Move this part on the day the money arrives, before you spend anything — 'pay yourself first'.",
+      "The numbers are a starting point. On a small stipend needs may take 70%; then save 10% and cut wants. The habit matters more than the exact split."
+    ],
+    "quiz": [
+      {
+        "question": "In the 50/30/20 rule, what is the 20% for?",
+        "options": ["Rent", "Savings and paying off debt", "Entertainment"],
+        "correctIndex": 1,
+        "explanation": "20% goes to savings (and extra debt payments)."
+      },
+      {
+        "question": "When is the best moment to move money to savings?",
+        "options": ["At the end of the month, if something is left", "The day the money arrives", "Only when you have a goal"],
+        "correctIndex": 1,
+        "explanation": "Pay yourself first: whatever is 'left over' at the end of the month is usually nothing."
+      }
+    ]
+  },
+  {
+    "id": "emergency-fund",
+    "title": "The emergency fund",
+    "summary": "Why your first savings goal should be boring.",
+    "minutes": 3,
+    "level": "beginner",
+    "paragraphs": [
+      "An emergency fund is money kept only for surprises: a broken phone, a medical bill, a late stipend, losing a part-time job.",
+      "A common target is three to six months of essential expenses. For a student, even one month of food and transport is a great start.",
+      "Keep it separate from your everyday card, so it is not spent by accident, but somewhere you can withdraw within a day — a savings account, not a long-term deposit.",
+      "Without this cushion, any surprise becomes debt: a credit card, a microloan or borrowing from friends."
+    ],
+    "quiz": [
+      {
+        "question": "Where should an emergency fund be kept?",
+        "options": ["In stocks", "Somewhere separate but quick to withdraw", "In cash at a friend's place"],
+        "correctIndex": 1,
+        "explanation": "It must be safe and available within a day, but not mixed with spending money."
+      },
+      {
+        "question": "A common target for an emergency fund is…",
+        "options": ["One week of expenses", "3–6 months of essential expenses", "One year of income"],
+        "correctIndex": 1,
+        "explanation": "Three to six months of essentials covers most surprises."
+      }
+    ]
+  },
+  {
+    "id": "needs-vs-wants",
+    "title": "Needs, wants and the 24-hour rule",
+    "summary": "Small tricks that stop impulse purchases.",
+    "minutes": 3,
+    "level": "beginner",
+    "paragraphs": [
+      "Most overspending is not one big purchase but many small ones: a coffee here, a delivery there, an in-app purchase at night.",
+      "Before buying a want, wait 24 hours. If you still want it tomorrow, buy it without guilt. Often the wish is gone.",
+      "Count the price in hours of work: if you earn 2 000 tenge an hour, a 20 000 tenge gadget is ten hours of your life.",
+      "Track spending for one week. Simply writing every purchase down tends to reduce wants without any other effort."
+    ],
+    "quiz": [
+      {
+        "question": "The 24-hour rule means…",
+        "options": ["Pay bills within a day", "Wait a day before buying a want", "Check your balance daily"],
+        "correctIndex": 1,
+        "explanation": "A pause separates a real want from an impulse."
+      }
+    ]
+  },
+  {
+    "id": "compound-interest",
+    "title": "Compound interest and the rule of 72",
+    "summary": "Interest that earns interest — the strongest force in saving.",
+    "minutes": 5,
+    "level": "intermediate",
+    "paragraphs": [
+      "Simple interest is paid only on the money you put in. Compound interest is paid on your money plus the interest already earned.",
+      "Example: 100 000 tenge at 10% a year. After one year you have 110 000. In the second year the 10% is paid on 110 000, so you get 121 000 — not 120 000.",
+      "The rule of 72 gives a quick estimate: divide 72 by the yearly rate to get how many years it takes to double. At 12% money doubles in about 6 years; at 6% — in about 12.",
+      "Compound interest works against you too: unpaid credit card debt grows the same way. Starting early is the whole trick — time does most of the work."
+    ],
+    "quiz": [
+      {
+        "question": "At 12% a year, money doubles in roughly…",
+        "options": ["3 years", "6 years", "12 years"],
+        "correctIndex": 1,
+        "explanation": "72 / 12 = 6 years."
+      },
+      {
+        "question": "100 000 at 10% compounded yearly is worth how much after 2 years?",
+        "options": ["120 000", "121 000", "110 000"],
+        "correctIndex": 1,
+        "explanation": "110 000 × 1.10 = 121 000."
+      }
+    ]
+  },
+  {
+    "id": "inflation",
+    "title": "Inflation: why cash under the mattress shrinks",
+    "summary": "Prices rise every year; your savings should try to keep up.",
+    "minutes": 4,
+    "level": "intermediate",
+    "paragraphs": [
+      "Inflation is the general rise in prices. If inflation is 9% a year, what costs 1 000 tenge today will cost about 1 090 next year.",
+      "Money that earns nothing loses buying power at the same rate. 'Real' return = deposit rate minus inflation.",
+      "A deposit at 14% with 9% inflation gives a real return of about 5%. A deposit at 7% with 9% inflation means you are slowly getting poorer.",
+      "Check the official inflation figure for your country once a year and compare it with what your savings earn."
+    ],
+    "quiz": [
+      {
+        "question": "Deposit 7% a year, inflation 9%. The real return is about…",
+        "options": ["+16%", "+2%", "−2%"],
+        "correctIndex": 2,
+        "explanation": "7 − 9 = −2%: the money buys less each year."
+      }
+    ]
+  },
+  {
+    "id": "credit-and-loans",
+    "title": "Credit cards, installments and microloans",
+    "summary": "How to read the real cost of borrowing.",
+    "minutes": 5,
+    "level": "intermediate",
+    "paragraphs": [
+      "Borrowing is buying today with tomorrow's money — and paying extra for it. Always compare loans by the annual effective rate (APR / ГЭСВ), which includes fees, not by the monthly payment.",
+      "'0-0-12' installments are free only if you pay every installment on time; late fees and add-on insurance can make them expensive.",
+      "Microloans are fast but very expensive. A short loan with a small daily rate can have a yearly cost many times higher than a bank loan.",
+      "A good rule for students: borrow only for things that keep their value or raise your income (a laptop for study), never for wants, and never take a new loan to repay an old one."
+    ],
+    "quiz": [
+      {
+        "question": "What is the best number to compare two loans?",
+        "options": ["The monthly payment", "The annual effective rate including fees", "The loan length"],
+        "correctIndex": 1,
+        "explanation": "The effective rate shows the full yearly cost, fees included."
+      },
+      {
+        "question": "Taking a new loan to pay an old one usually…",
+        "options": ["Solves the problem", "Makes the debt grow", "Improves your credit history"],
+        "correctIndex": 1,
+        "explanation": "It is the start of a debt spiral."
+      }
+    ]
+  },
+  {
+    "id": "deposits",
+    "title": "Bank deposits and the deposit guarantee",
+    "summary": "Savings vs term deposits, and what protects your money.",
+    "minutes": 4,
+    "level": "beginner",
+    "paragraphs": [
+      "A term deposit pays more but locks the money for a period; an early withdrawal usually loses part of the interest. A savings deposit pays a bit less but lets you add and take money.",
+      "In Kazakhstan deposits in participating banks are covered by the Kazakhstan Deposit Insurance Fund (KDIF) up to a limit set by law; the limit depends on the type of deposit and currency. Check the current limits on the fund's website before you choose.",
+      "Higher rates usually come with conditions: a minimum balance, no withdrawals, or a card you must use. Read them before you open the deposit.",
+      "Keep the emergency fund in a flexible deposit and longer goals in a term deposit."
+    ],
+    "quiz": [
+      {
+        "question": "What happens if you close a term deposit early?",
+        "options": ["Nothing", "You usually lose part of the interest", "The bank adds a bonus"],
+        "correctIndex": 1,
+        "explanation": "That is the price of the higher rate."
+      }
+    ]
+  },
+  {
+    "id": "scams",
+    "title": "Scams: 'the bank security service' is calling",
+    "summary": "The most common tricks and one rule that beats them all.",
+    "minutes": 4,
+    "level": "beginner",
+    "paragraphs": [
+      "The most common scam starts with a call from 'the bank's security service' or 'the police': your account is under attack, move the money to a 'safe account' right now.",
+      "A real bank never asks for an SMS code, a card's CVV or a transfer to a 'safe account'. Hang up and call the number printed on your card yourself.",
+      "Other classics: a 'friend' on a messenger urgently asking to borrow money; a job that pays only if you first pay a fee; investments 'guaranteed' to return 30% a month; renting out your card or account to someone (that makes you part of the crime).",
+      "One rule: urgency plus secrecy plus money = scam. Stop, hang up, check through a channel you choose."
+    ],
+    "quiz": [
+      {
+        "question": "'The bank' calls and asks for the SMS code to 'cancel a suspicious transfer'. You…",
+        "options": ["Read out the code quickly", "Hang up and call the number on your card", "Send the code by message instead"],
+        "correctIndex": 1,
+        "explanation": "A real bank never asks for codes. Call back on the official number."
+      },
+      {
+        "question": "An investment promises 30% a month, guaranteed. It is most likely…",
+        "options": ["A great deal", "A scam or a pyramid", "A government bond"],
+        "correctIndex": 1,
+        "explanation": "Guaranteed high returns are the classic sign of a pyramid scheme."
+      }
+    ]
+  }
+]

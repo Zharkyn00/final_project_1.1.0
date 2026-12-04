@@ -1,0 +1,24 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    avoid_print: error
+    empty_catches: error
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+
+linter:
+  rules:
+    - avoid_print
+    - empty_catches
+    - prefer_const_constructors
+    - prefer_final_locals
+    - always_use_package_imports
+    - cancel_subscriptions
+    - unawaited_futures
