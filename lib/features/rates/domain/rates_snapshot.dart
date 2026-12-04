@@ -87,10 +87,7 @@ class RatesView {
     this.lastError,
   });
 
-  final RatesSnapshot snapshot;
-  final bool isStale;
-  final DateTime? cachedAt;
-  final ApiException? lastError;
+
 
   /// Matches the code or the name; never mutates the snapshot.
   List<CurrencyRate> filter(String query) {
